@@ -1,0 +1,4 @@
+interface:
+  display_name: "Weixin CloudRun CLI"
+  short_description: "Use and script WeChat CloudRun CLI commands."
+  default_prompt: "Use the Weixin CloudRun CLI skill to install, authenticate, inspect, deploy, manage, and automate WeChat CloudRun services from the command line."
